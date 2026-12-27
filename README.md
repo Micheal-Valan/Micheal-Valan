@@ -14,7 +14,7 @@ I'm interested in building practical AI-powered applications and backend systems
 
 **Programming:** Python, SQL
 
-**AI & Machine Learning:** Machine Learning, Deep Learning, TensorFlow, Scikit-learn, Pandas, NumPy
+**AI & Machine Learning:** Machine Learning, Scikit-learn, Pandas, NumPy
 
 **Generative AI:** RAG, LLM Applications, LangChain, LangGraph, AI Agents
 
